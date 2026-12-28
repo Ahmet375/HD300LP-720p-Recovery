@@ -2,7 +2,7 @@
 
 **Rockchip RK3326-S · LVDS 1280 × 720 · Samsung 8 GB eMMC · Android 12**
 
-**[Download IMG files / IMG dosyalarını indir](https://github.com/Ahmet375/HD300LP-720p-Recovery/releases/tag/v2.0)**
+**[Recovery ZIP / Kurtarma ZIP dosyası](https://github.com/Ahmet375/HD300LP-720p-Recovery/releases/tag/v2.0)**
 
 [English handbook](docs/HD300LP-V1.0-720p-v2-EN.pdf) · [Türkçe kurtarma kılavuzu](docs/HD300LP-V1.0-720p-v2-TR.pdf) · [SHA-256](SHA256SUMS)
 
@@ -30,7 +30,7 @@ The input digest is listed in SHA256SUMS. Output files are read back and verifie
 
 These are alternatives. Never flash them in sequence as a set. USB peripheral mode still requires Android debugging authorization. Diagnostic builds enable verbose console logging. Keep logs private. Bluetooth off was a workaround on the tested unit and prevents using Bluetooth accessories.
 
-Download images from Releases. GitHub’s automatic source archives contain only the project files. The separate recovery archive contains individual partitions. Never write a partition file to LBA 0. Personal backups and user data are excluded. The tool does not repair Android user data. Review the handbook before any write. Incorrect offsets can render a device unbootable.
+In Releases, download **HD300LP_V1.0_720P_Kurtarma.zip** under Assets. Read README_EN.txt and use SHA256.txt inside that archive to check both images. The raw image has the original 600p boot and freshly emptied user file systems. Vendor storage, security and misc were zeroed. This copy has not been restore-tested. A full write can erase device-specific records and prevent boot. Skip it on an intact system. Never write the standalone boot image to LBA 0. The tool does not repair Android user data. Review the handbook before any write. Incorrect offsets can render a device unbootable.
 
 ## Türkçe
 
@@ -50,7 +50,7 @@ Araç boot özetini SHA256SUMS içindeki referansla karşılaştırır. Eşleşm
 
 Üç imajı peş peşe yüklemeyin. Tanı sürümleri ayrıntılı günlük tutar. Günlükleri özel saklayın. Bu cihazdaki Wi-Fi kopmasına geçici çözüm olarak Bluetooth kapatıldı. Bluetooth aksesuarları bu durumda çalışmaz.
 
-İmajları Releases bölümünden indirin. Otomatik kaynak kodu arşivleri yalnızca proje dosyalarını içerir. Ayrı kurtarma arşivi bölüm imajlarından oluşur. Bölüm dosyalarını LBA 0’a yazmayın. Kişisel yedekler ve kullanıcı verileri hariç tutulmuştur. Araç Android kullanıcı verilerini onarmaz. Yanlış adrese yazmak cihazın açılmasını engelleyebilir.
+Releases bölümünde Assets altındaki **HD300LP_V1.0_720P_Kurtarma.zip** dosyasını indirin. Arşivdeki README.txt dosyasını okuyun ve iki imajı arşivdeki SHA256.txt ile doğrulayın. Ham imaj özgün 600p boot içerir. Kullanıcı dosya sistemleri boş oluşturuldu. Üretici kayıt alanı, security ve misc sıfırlandı. Temiz tam imaj cihazda sınanmadı. Tam yazma cihaza özgü kayıtları silebilir ve açılışı engelleyebilir. Sistem sağlamsa bu adımı atlayın. Ayrı boot imajını LBA 0’a yazmayın. Araç Android kullanıcı verilerini onarmaz. Yanlış adrese yazmak cihazın açılmasını engelleyebilir.
 
 ## Documentation source / Kılavuz kaynağı
 
