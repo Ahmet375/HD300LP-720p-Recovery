@@ -1,4 +1,4 @@
-# HD300LP-V1.0 · 720p Recovery
+# HY300 & HD300LP-V1.0 Rockchip RK3326-S · 720p Recovery
 
 **Rockchip RK3326-S · LVDS 1280 × 720 · Samsung 8 GB eMMC · Android 12**
 
