@@ -1,0 +1,16 @@
+*.img
+*.bin
+*.log
+*.txt
+*.zip
+*.rar
+*.apk
+*.p12
+*.jks
+*.key
+*.pass
+*.pem
+.env*
+__pycache__/
+.venv/
+generated/
