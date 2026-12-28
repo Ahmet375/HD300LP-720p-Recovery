@@ -2,6 +2,8 @@
 
 **Rockchip RK3326-S · LVDS 1280 × 720 · Samsung 8 GB eMMC · Android 12**
 
+**[Download IMG files / IMG dosyalarını indir](https://github.com/Ahmet375/HD300LP-720p-Recovery/releases/tag/v2.0)**
+
 [English handbook](docs/HD300LP-V1.0-720p-v2-EN.pdf) · [Türkçe kurtarma kılavuzu](docs/HD300LP-V1.0-720p-v2-TR.pdf) · [SHA-256](SHA256SUMS)
 
 ## English
@@ -28,7 +30,7 @@ The input digest is listed in SHA256SUMS. Output files are read back and verifie
 
 These are alternatives. Never flash them in sequence as a set. USB peripheral mode still requires Android debugging authorization. Diagnostic builds enable verbose console logging. Keep logs private. Bluetooth off was a workaround on the tested unit and prevents using Bluetooth accessories.
 
-The repository contains no firmware images, personal backups or vendor utilities. The tool does not repair Android user data. Review the handbook before any write. Incorrect offsets can render a device unbootable.
+Download images from Releases. GitHub’s automatic source archives contain only the project files. The separate recovery archive contains individual partitions. Never write a partition file to LBA 0. Personal backups and user data are excluded. The tool does not repair Android user data. Review the handbook before any write. Incorrect offsets can render a device unbootable.
 
 ## Türkçe
 
@@ -48,7 +50,7 @@ Araç boot özetini SHA256SUMS içindeki referansla karşılaştırır. Eşleşm
 
 Üç imajı peş peşe yüklemeyin. Tanı sürümleri ayrıntılı günlük tutar. Günlükleri özel saklayın. Bu cihazdaki Wi-Fi kopmasına geçici çözüm olarak Bluetooth kapatıldı. Bluetooth aksesuarları bu durumda çalışmaz.
 
-Depoda firmware imajları, kişisel yedekler veya üretici araçları yoktur. Araç Android kullanıcı verilerini onarmaz. Yanlış adrese yazmak cihazın açılmasını engelleyebilir.
+İmajları Releases bölümünden indirin. Otomatik kaynak kodu arşivleri yalnızca proje dosyalarını içerir. Ayrı kurtarma arşivi bölüm imajlarından oluşur. Bölüm dosyalarını LBA 0’a yazmayın. Kişisel yedekler ve kullanıcı verileri hariç tutulmuştur. Araç Android kullanıcı verilerini onarmaz. Yanlış adrese yazmak cihazın açılmasını engelleyebilir.
 
 ## Documentation source / Kılavuz kaynağı
 
